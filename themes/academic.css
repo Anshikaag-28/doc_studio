@@ -1,0 +1,70 @@
+@page {
+    size: A4;
+    margin: 18mm 16mm 20mm 16mm;
+    @bottom-center {
+        content: "Page " counter(page) " of " counter(pages);
+        font-size: 9pt;
+        color: #555;
+    }
+}
+body {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 10.5pt;
+    line-height: 1.5;
+    color: #1a1a1a;
+}
+h1 {
+    font-size: 19pt;
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+}
+h2 {
+    font-size: 13pt;
+    color: #1f3a5f;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    page-break-after: avoid;
+}
+h3 {
+    font-size: 11pt;
+    color: #333;
+    page-break-after: avoid;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    page-break-inside: avoid;
+}
+th, td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+    font-size: 9.5pt;
+    text-align: left;
+}
+th {
+    background: #eef2f6;
+}
+blockquote {
+    border-left: 3px solid #1f3a5f;
+    margin: 12px 0;
+    padding: 6px 12px;
+    background: #f8fafc;
+    color: #333;
+}
+.diagram-box {
+    text-align: center;
+    margin: 14px 0;
+    padding: 8px;
+    border: 1px solid #ddd;
+    page-break-inside: avoid;
+}
+svg {
+    max-width: 100%;
+    height: auto;
+}
+.references li {
+    font-size: 9.5pt;
+    margin-bottom: 4px;
+}

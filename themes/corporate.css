@@ -1,0 +1,70 @@
+@page {
+    size: A4;
+    margin: 16mm 15mm 18mm 15mm;
+    @top-right {
+        content: "Executive Report";
+        font-size: 8.5pt;
+        color: #64748b;
+    }
+    @bottom-center {
+        content: "Page " counter(page) " of " counter(pages);
+        font-size: 8.5pt;
+        color: #64748b;
+    }
+}
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #0f172a;
+}
+h1 {
+    font-size: 21pt;
+    color: #ffffff;
+    background: #0f4c81;
+    padding: 14px 18px;
+    border-radius: 6px;
+    margin-top: 0;
+}
+h2 {
+    font-size: 13pt;
+    color: #0f4c81;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+    margin-top: 18px;
+    page-break-after: avoid;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    page-break-inside: avoid;
+}
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 7px 9px;
+    font-size: 9.5pt;
+    text-align: left;
+}
+th {
+    background: #0f4c81;
+    color: #ffffff;
+}
+blockquote {
+    border-left: 4px solid #0ea5e9;
+    background: #f0f9ff;
+    padding: 8px 12px;
+    margin: 12px 0;
+}
+.diagram-box {
+    text-align: center;
+    margin: 14px 0;
+    padding: 10px;
+    background: #f8fafc;
+    border-radius: 6px;
+    page-break-inside: avoid;
+}
+svg {
+    max-width: 100%;
+    height: auto;
+}
